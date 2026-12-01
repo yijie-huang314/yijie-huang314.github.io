@@ -28,7 +28,7 @@ Preprints
 
 Journal Publications
 ======
-**[11]**  [Mean field game of optimal tracking portfolio.](https://www.arxiv.org/abs/2505.01858) (with Lijun Bo and Xiang Yu) ***IEEE Transactions on Automatic Control***, forthcoming, 2026+. [[ArXiv](https://www.arxiv.org/abs/2505.01858)]
+**[11]**  [Mean field game of optimal tracking portfolio.](https://doi.org/10.1109/TAC.2026.3758496) (with Lijun Bo and Xiang Yu) ***IEEE Transactions on Automatic Control***, forthcoming, 2026+. [[ArXiv](https://www.arxiv.org/abs/2505.01858)]
 
 **[10]**  [Continuous-time reinforcement learning for optimal switching over multiple regimes.](https://www.arxiv.org/abs/2512.04697) (with Mengge Li, Xiang Yu and Zhou Zhou)  ***Finance and Stochastics***, forthcoming, 2026+. [[ArXiv](https://www.arxiv.org/abs/2512.04697)]
 
