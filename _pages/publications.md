@@ -17,13 +17,13 @@ Preprints
 
 **[16]**  [Model-free reinforcement learning for continuous time and state: a stochastic maximum principle approach.](https://arxiv.org/abs/2609.38745) (with Lijun Bo and Jingfei Wang) Submitted, 2026. [[ArXiv](https://arxiv.org/abs/2609.38745)]
 
-**[15]**  Convergence of policy iteration for entropy-regularized mean-field control problems with centralized policy. (with Jinxin Li) Submitted, 2026.
+**[15]**  [Dynamic pricing for a two-sided data market platform.](https://arxiv.org/abs/2607.17119) (with Lijun Bo and Dongfang Yang) Submitted, 2026. [[ArXiv](https://arxiv.org/abs/2607.17119)]
 
-**[14]**  [Dynamic pricing for a two-sided data market platform.](https://arxiv.org/abs/2607.17119) (with Lijun Bo and Dongfang Yang) Submitted, 2026. [[ArXiv](https://arxiv.org/abs/2607.17119)]
+**[14]**  [Optimal consumption and retirement time under shortfall risk measure.](https://arxiv.org/abs/2606.18935) (with Lijun Bo and Tingting Zhang) Submitted, 2026. [[ArXiv](https://arxiv.org/abs/2606.18935)]
 
-**[13]**  [Optimal consumption and retirement time under shortfall risk measure.](https://arxiv.org/abs/2606.18935) (with Lijun Bo and Tingting Zhang) Submitted, 2026. [[ArXiv](https://arxiv.org/abs/2606.18935)]
+**[13]**  [Deterministic policy gradient for learning equilibrium in time-inconsistent control problems.](https://www.arxiv.org/abs/2606.11798) (with Xin Guo and Xiang Yu)  Submitted, 2026. [[ArXiv](https://www.arxiv.org/abs/2606.11798)]
 
-**[12]**  [Deterministic policy gradient for learning equilibrium in time-inconsistent control problems.](https://www.arxiv.org/abs/2606.11798) (with Xin Guo and Xiang Yu)  Submitted, 2026. [[ArXiv](https://www.arxiv.org/abs/2606.11798)]
+**[12]**  Convergence of policy iteration for entropy-regularized mean-field control problems with centralized policy. (with Jinxin Li) Major Revision with ***Journal of Optimization Theory and Applications***.
 
 
 Journal Publications
