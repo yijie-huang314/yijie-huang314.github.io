@@ -9,7 +9,7 @@ author_profile: true
 
 Preprints
 ======
-**[20]**  Data-driven policy gradient learning for continuous-time stochastic control under recursive utility. (with Lijun Bo and Jingfei Wang) Submitted, 2026. [ArXiv]
+**[20]**  [Data-driven policy gradient learning for continuous-time stochastic control under recursive utility.](https://arxiv.org/abs/2612.36407) (with Lijun Bo and Jingfei Wang) Submitted, 2026. [[ArXiv](https://arxiv.org/abs/2612.36407)]
 
 **[19]**  [Model-free reinforcement learning for continuous time optimal stopping: A stochastic maximum principle approach.](https://arxiv.org/abs/2611.36085) (with Lijun Bo and Jingfei Wang) Submitted, 2026. [[ArXiv](https://arxiv.org/abs/2611.36085)]
 
